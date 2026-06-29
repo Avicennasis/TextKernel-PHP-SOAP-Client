@@ -56,7 +56,7 @@ class ProjectsServiceService extends \SoapClient
     );
 
     /**
-     * @param array $options A array of config values
+     * @param array $options An array of config values
      * @param string $wsdl The wsdl file to use
      */
     public function __construct(array $options = array(), $wsdl = null)
